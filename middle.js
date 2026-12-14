@@ -6,7 +6,7 @@
     "fase-consultoria": [
       ["Planteamiento", "Necesidades, límites y criterios de partida", "Inicio", "Proyecto", "Alcance"],
       ["Información de partida", "Planos, requisitos y decisiones ya tomadas", "Documentos", "Proyecto", "Contexto"],
-      ["Condicionantes", "Restricciones técnicas y espacios disponibles", "Análisis", "Equipo técnico", "Criterios"],
+      ["Condicionantes", "Espacios disponibles, requisitos técnicos y normativa aplicable", "Análisis", "Equipo técnico", "Criterios"],
       ["Alternativas", "Comparación de opciones de diseño o montaje", "Consultoría", "Equipo técnico", "Opciones"],
       ["Interlocutores", "Responsables y decisiones a coordinar", "Gestión", "Proyecto", "Acuerdos"],
       ["Hoja de ruta", "Prioridades, fases y puntos pendientes", "Planificación", "Proyecto", "Acciones"],
@@ -14,10 +14,10 @@
     "fase-revision": [
       ["Planos y detalles", "Correspondencia entre distribución, cotas y usos", "Planos", "Equipo técnico", "Contraste"],
       ["Implantación de stands", "Dimensiones, accesos y documentación de montaje", "Stands", "Montaje", "Implantación"],
-      ["Sistemas estructurales", "Configuración y documentación de los elementos", "Estructuras", "Equipo técnico", "Contraste"],
-      ["Cálculos", "Hipótesis, cargas y coherencia de la información", "Cálculos", "Equipo técnico", "Revisión"],
+      ["Estructuras y cálculos", "Configuración estructural y documentación de cálculo", "Estructuras", "Equipo técnico", "Contraste"],
       ["Rigging", "Elementos suspendidos y puntos de anclaje previstos", "Rigging", "Montaje", "Planos"],
-      ["Observaciones", "Puntos a aclarar o corregir con cada responsable", "Registro", "Proyecto", "Acciones"],
+      ["Evacuación y aforo", "Planes de seguridad y evacuación, recorridos, salidas y criterios de ocupación", "Seguridad", "Equipo técnico", "Consulta"],
+      ["Normativa y observaciones", "Revisión de la normativa aplicable y puntos a aclarar", "Registro", "Proyecto", "Acciones"],
     ],
     "fase-documentacion": [
       ["Planos base", "Referencias y geometría del espacio", "Planos", "Diseño", "Entrada"],
