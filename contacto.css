@@ -1,0 +1,190 @@
+.contact-page {
+  --contact-gutter: 40px;
+  background: #0a0a0a;
+}
+
+.contact-shell {
+  width: min(1200px, 100% - var(--contact-gutter) * 2);
+  margin-inline: auto;
+}
+
+.contact-cover {
+  padding-block: 200px 88px;
+  background: #0a0a0a;
+  color: #fff;
+}
+
+.contact-cover__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 360px);
+  align-items: end;
+  gap: 20px;
+}
+
+.contact-cover__heading {
+  display: grid;
+  gap: 24px;
+}
+
+.contact-caption {
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+.contact-cover h1 {
+  max-width: 710px;
+  font: 500 144px/.9 "Inter Display", Inter, sans-serif;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+
+.contact-cover__intro {
+  color: #a3a3a3;
+  font-size: 20px;
+  line-height: 1.45;
+  letter-spacing: -.02em;
+}
+
+.contact-work {
+  padding-block: 104px 136px;
+  background: #fff;
+  color: #0a0a0a;
+  color-scheme: light;
+}
+
+.contact-work__columns {
+  display: grid;
+  grid-template-columns: minmax(0, 536fr) minmax(0, 608fr);
+  align-items: start;
+  gap: 56px;
+}
+
+.contact-work__photo {
+  width: 100%;
+  height: 340px;
+  border-radius: 22px;
+  object-fit: cover;
+}
+
+.contact-work__details {
+  display: grid;
+  gap: 32px;
+  margin: 32px 0 0;
+}
+
+.contact-work__details dt { color: #6b6b6b; }
+.contact-work__details dd {
+  margin: 6px 0 0;
+  font: 500 28px/1.15 "Inter Display", Inter, sans-serif;
+  letter-spacing: -.035em;
+}
+
+.review-form {
+  display: grid;
+  gap: 18px;
+  min-width: 0;
+  padding: 36px;
+  background: #f3f3f3;
+  border-radius: 26px;
+}
+
+.review-form label {
+  display: grid;
+  min-width: 0;
+  gap: 8px;
+  color: #6b6b6b;
+}
+
+.review-form :is(input, select, textarea) {
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 15px;
+  border: 1px solid #dcdcdc;
+  border-radius: 14px;
+  background: #fff;
+  color: #0a0a0a;
+  font-size: 14px;
+  line-height: 1.2;
+}
+
+.review-form :is(input, textarea)::placeholder, .review-form select:invalid { color: #767676; }
+.review-form textarea { min-height: 120px; resize: vertical; }
+
+.review-form :focus-visible {
+  outline: 2px solid #0a0a0a;
+  outline-offset: 3px;
+}
+
+.review-form__submit {
+  width: 100%;
+  min-height: 49px;
+  padding: 12px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: #0a0a0a;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  transition: background-color .25s ease;
+}
+
+.review-form__submit:hover { background: #292929; }
+
+.review-form__note {
+  display: grid;
+  justify-items: center;
+  gap: 8px;
+  color: #6b6b6b;
+  font-size: 14px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.review-form__copy {
+  padding: 4px 8px;
+  border: 0;
+  background: transparent;
+  color: #0a0a0a;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.review-form__status:empty { display: none; }
+
+@media (max-width: 1199px) {
+  .contact-page { --contact-gutter: 32px; }
+  .contact-cover { padding-block: 168px 64px; }
+  .contact-cover__inner { grid-template-columns: 1fr; gap: 28px; }
+  .contact-cover h1 { max-width: 820px; font-size: 96px; line-height: .92; }
+  .contact-cover__intro { max-width: 520px; }
+  .contact-work { padding-block: 80px 112px; }
+  .contact-work__columns { grid-template-columns: minmax(0, 1fr); gap: 48px; }
+  .contact-work__photo { height: 300px; }
+}
+
+@media (max-width: 809px) {
+  .contact-page { --contact-gutter: 20px; }
+  .contact-cover { padding-block: 136px 48px; }
+  .contact-cover__inner { gap: 24px; }
+  .contact-cover h1 { font-size: 64px; line-height: .95; letter-spacing: -.04em; }
+  .contact-cover__intro { font-size: 18px; }
+  .contact-caption { font-size: 11px; }
+  .contact-work { padding-block: 56px 96px; }
+  .contact-work__columns { gap: 40px; }
+  .contact-work__photo { display: none; }
+  .contact-work__details { margin-top: 0; }
+  .contact-work__details dd { font-size: 22px; }
+  .review-form { padding: 22px; border-radius: 22px; }
+}
+
+@media (max-width: 539px) {
+  .contact-cover h1 { font-size: 56px; }
+  .contact-cover__intro { font-size: 17px; }
+}
+
+@media (max-width: 359px) {
+  .contact-cover h1 { font-size: 49px; }
+}
