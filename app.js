@@ -309,7 +309,7 @@ function setupContact() {
       "",
       `Nombre: ${fields.get("nombre").trim()}`,
       `Correo electrónico: ${fields.get("email").trim()}`,
-      `Tipo de revisión: ${fields.get("disciplina")}`,
+      `Área de interés: ${fields.get("disciplina")}`,
       "",
       "Proyecto",
       fields.get("mensaje").trim(),

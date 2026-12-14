@@ -5,13 +5,13 @@
   <meta name="robots" content="noindex">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0a0a0a">
-  <meta name="description" content="Prepara una revisión técnica de planos, stands o montajes para ferias y eventos con Fairvision.">
+  <meta name="description" content="Prepara una consulta para Fairvision sobre revisión técnica, delineación, gestión de proyectos o mentoring de equipos.">
   <title>Contacto — Fairvision</title>
   <link rel="icon" href="assets/fairvision-marca.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <link rel="stylesheet" href="header.css">
   <link rel="stylesheet" href="contacto.css">
-  <script src="app.js" defer></script>
+  <script src="app.js?v=7f11fe50" defer></script>
 </head>
 <body class="contact-page" id="inicio">
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -33,12 +33,12 @@
           <a href="index.html#especialidades">Especialidades</a>
           <a href="index.html#alcance">Alcance</a>
           <a href="index.html#galeria">Galería</a>
-          <a href="index.html#eventos">Eventos</a>
+          <a href="index.html#eventos">Ámbitos</a>
           <a class="header__mobile-contact" href="contacto.html" aria-current="page">Contacto</a>
         </div>
-        <a class="header__cta header__mobile-action" href="#solicitud">Solicitar revisión <span class="header__arrow" aria-hidden="true"></span></a>
+        <a class="header__cta header__mobile-action" href="#solicitud">Consultar proyecto <span class="header__arrow" aria-hidden="true"></span></a>
       </nav>
-      <a class="header__cta header__desktop-action" href="#solicitud">Solicitar revisión <span class="header__arrow" aria-hidden="true"></span></a>
+      <a class="header__cta header__desktop-action" href="#solicitud">Consultar proyecto <span class="header__arrow" aria-hidden="true"></span></a>
     </div>
   </header>
 
@@ -46,43 +46,45 @@
     <section class="contact-cover" aria-labelledby="contact-page-title">
       <div class="contact-shell contact-cover__inner">
         <div class="contact-cover__heading">
-          <p class="contact-caption">Solicitar revisión</p>
-          <h1 id="contact-page-title" aria-label="Hablemos de tu evento.">
+          <p class="contact-caption">Consultar proyecto</p>
+          <h1 id="contact-page-title" aria-label="Hablemos de tu proyecto.">
             <span class="hero__word" style="--word-index: 0" aria-hidden="true">Hablemos</span>
             <span class="hero__word" style="--word-index: 1" aria-hidden="true">de</span>
             <span class="hero__word" style="--word-index: 2" aria-hidden="true">tu</span>
-            <span class="hero__word" style="--word-index: 3" aria-hidden="true">evento.</span>
+            <span class="hero__word" style="--word-index: 3" aria-hidden="true">proyecto.</span>
           </h1>
         </div>
-        <p class="contact-cover__intro">Cuéntanos qué vas a montar y qué parte del plano, el recinto o el evento necesitas revisar.</p>
+        <p class="contact-cover__intro">Cuéntanos qué estás preparando, en qué punto estás y qué te gustaría resolver.</p>
       </div>
     </section>
 
-    <section class="contact-work" id="solicitud" aria-label="Preparar una revisión">
+    <section class="contact-work" id="solicitud" aria-label="Preparar un resumen del proyecto">
       <div class="contact-shell contact-work__columns">
         <div class="contact-work__info">
-          <img class="contact-work__photo" src="assets/ingenieria.webp" alt="Equipo técnico comprobando el montaje de un stand en el pabellón" width="850" height="590" loading="lazy">
+          <img class="contact-work__photo" src="assets/delineacion.webp" alt="Un profesional revisa un plano en papel y su dibujo en pantalla" width="850" height="590" loading="lazy">
           <dl class="contact-work__details">
-            <div><dt class="contact-caption">Planos</dt><dd>Implantación, recorridos y accesos.</dd></div>
-            <div><dt class="contact-caption">Ferias</dt><dd>Stands, pasillos y zonas comunes.</dd></div>
-            <div><dt class="contact-caption">Eventos</dt><dd>Escenarios y zonas de producción.</dd></div>
-            <div><dt class="contact-caption">Documentación</dt><dd>Planos y descripción del montaje.</dd></div>
+            <div><dt class="contact-caption">Consultoría</dt><dd>Decisiones técnicas y revisión de cálculos.</dd></div>
+            <div><dt class="contact-caption">Planos y montaje</dt><dd>Delineación, estructuras, stands y rigging.</dd></div>
+            <div><dt class="contact-caption">Proyectos</dt><dd>Planificación y coordinación de la ejecución.</dd></div>
+            <div><dt class="contact-caption">Equipos</dt><dd>Mentoring, roles y procesos de trabajo.</dd></div>
           </dl>
         </div>
 
         <form class="review-form" id="contact-form">
           <label><span class="contact-caption">Nombre</span><input name="nombre" type="text" placeholder="Tu nombre" autocomplete="name" required maxlength="120"></label>
           <label><span class="contact-caption">Correo electrónico</span><input name="email" type="email" placeholder="nombre@ejemplo.com" autocomplete="email" required maxlength="254"></label>
-          <label><span class="contact-caption">Tipo de revisión</span>
+          <label><span class="contact-caption">Área de interés</span>
             <select name="disciplina" required>
-              <option value="" disabled selected>Elige un tipo de revisión</option>
-              <option>Revisión de planos</option>
-              <option>Feria o exposición</option>
-              <option>Evento</option>
+              <option value="" disabled selected>Elige un área</option>
+              <option>Consultoría técnica</option>
+              <option>Estructuras, stands y rigging</option>
+              <option>Planos y delineación</option>
+              <option>Gestión de proyectos</option>
+              <option>Mentoring y gestión de equipos</option>
               <option>Otra consulta</option>
             </select>
           </label>
-          <label><span class="contact-caption">¿Qué necesitas revisar?</span><textarea name="mensaje" placeholder="Proyecto, recinto, fecha y puntos que quieres comprobar" required maxlength="4000"></textarea></label>
+          <label><span class="contact-caption">¿En qué podemos ayudarte?</span><textarea name="mensaje" placeholder="Proyecto, fase actual y qué necesitas resolver" required maxlength="4000"></textarea></label>
           <button type="submit" class="review-form__submit">Descargar resumen</button>
           <div class="review-form__note">
             <button type="button" class="review-form__copy" data-copy-brief>Copiar resumen</button>
@@ -97,12 +99,12 @@
   <footer class="footer">
     <div class="footer__links">
       <div class="footer__intro">
-        <p>Revisión técnica de planos, stands y montajes para ferias, congresos y eventos.</p>
-        <a class="pill pill--light" href="#solicitud">Solicitar revisión <span aria-hidden="true">↗</span></a>
+        <p>Consultoría técnica, documentación y gestión de proyectos y equipos.</p>
+        <a class="pill pill--light" href="#solicitud">Consultar proyecto <span aria-hidden="true">↗</span></a>
       </div>
-      <div><p class="eyebrow">Servicios</p><a href="index.html#servicios">Planos y stands</a><a href="index.html#especialidades">Montaje y estructuras</a><a href="index.html#alcance">Alcance de revisión</a></div>
-      <div><p class="eyebrow">Proceso</p><a href="index.html#proceso">Documentación</a><a href="index.html#proceso">Contraste en recinto</a><a href="index.html#proceso">Seguimiento</a></div>
-      <div><p class="eyebrow">Explora</p><a href="index.html#servicios">Servicios</a><a href="index.html#proceso">Proceso</a><a href="index.html#especialidades">Especialidades</a><a href="index.html#alcance">Alcance</a><a href="index.html#galeria">Galería</a><a href="index.html#eventos">Eventos</a><a href="contacto.html" aria-current="page">Contacto</a></div>
+      <div><p class="eyebrow">Servicios</p><a href="index.html#servicios">Consultoría técnica</a><a href="index.html#especialidades">Estructuras y planos</a><a href="index.html#alcance">Proyectos y equipos</a></div>
+      <div><p class="eyebrow">Proceso</p><a href="index.html#proceso">Documentación</a><a href="index.html#proceso">Ejecución</a><a href="index.html#proceso">Seguimiento</a></div>
+      <div><p class="eyebrow">Explora</p><a href="index.html#servicios">Servicios</a><a href="index.html#proceso">Proceso</a><a href="index.html#especialidades">Especialidades</a><a href="index.html#alcance">Alcance</a><a href="index.html#galeria">Galería</a><a href="index.html#eventos">Ámbitos</a><a href="contacto.html" aria-current="page">Contacto</a></div>
       <div><p class="eyebrow">Fairvision</p><a href="index.html#filosofia">Sobre Fairvision</a><a href="#inicio">Volver arriba ↑</a></div>
     </div>
   </footer>
